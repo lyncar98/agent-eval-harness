@@ -16,7 +16,13 @@ The model is not the system you're testing. What you're actually testing is an a
 
 This harness encodes the patterns that make that distinction measurable. It's the sanitized, generalized version of an eval system I built for production agents in a high-stakes domain (AI for classrooms, where a hallucinated curriculum standard is a kid getting taught something wrong). The patterns generalize to any agent that talks to users where being wrong has consequences.
 
-Full background: [*Everyone Is Building AI Agents. Almost Nobody Is Evaluating Them Correctly.*](https://medium.com/@lyndon.carlson)
+Full background: [*Everyone Is Building AI Agents. Almost Nobody Is Evaluating Them Correctly.*](https://medium.com/@lyndon.carlson/everyone-is-building-ai-agents-almost-nobody-is-evaluating-them-correctly-2e6e0e3a426d)
+
+**Companion evaluation & governance articles:**
+- [Everyone Is Building AI Agents. Almost Nobody Is Evaluating Them Correctly.](https://medium.com/@lyndon.carlson/everyone-is-building-ai-agents-almost-nobody-is-evaluating-them-correctly-2e6e0e3a426d)
+- [The Regulation Showed Up in My Architecture Diagram Before It Showed Up in the Law](https://medium.com/@lyndon.carlson/the-regulation-showed-up-in-my-architecture-diagram-before-it-showed-up-in-the-law-8a4c6887fa6b)
+- [Who Owns AI After It Ships?](https://medium.com/@lyndon.carlson/who-owns-ai-after-it-ships-9e17c58cee8f)
+- [When the Auditor Becomes the Attacker](https://medium.com/@lyndon.carlson/when-the-auditor-becomes-the-attacker-b51aafa025dd)
 
 ## What it does
 
@@ -156,4 +162,4 @@ MIT — see [`LICENSE`](./LICENSE).
 
 ---
 
-Built and maintained by [Lyndon Carlson](https://github.com/lyndon-carlson) — Director of AI at Trissential, founding CTO of ChatLPO. I write about applied AI strategy, evaluation, and governance on [Medium](https://medium.com/@lyndon.carlson).
+Built and maintained by [Lyndon Carlson](https://github.com/lyncar98) — Director of AI at Trissential, founding CTO of ChatLPO, founder of [Lautum.AI](https://lautum.ai). I write about applied AI strategy, evaluation, and governance on [Medium](https://medium.com/@lyndon.carlson).
