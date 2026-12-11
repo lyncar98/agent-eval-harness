@@ -2,7 +2,7 @@
 
 > Production-grade evaluation for LLM agents. A grader registry (code / model / human), `pass@1` / `pass@k` / `pass^k` consistency scoring, calibrated LLM judges, and an org → project → agent standards cascade.
 
-[![CI](https://github.com/lyndon-carlson/agent-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/lyndon-carlson/agent-eval-harness/actions/workflows/ci.yml)
+[![CI](https://github.com/lyncar98/agent-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/lyncar98/agent-eval-harness/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 
